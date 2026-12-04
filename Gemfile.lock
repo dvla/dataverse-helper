@@ -53,7 +53,7 @@ GEM
       snaky_hash (~> 2.0, >= 2.0.3)
       version_gem (~> 1.1, >= 1.1.9)
     ostruct (0.6.3)
-    rack (3.2.5)
+    rack (3.2.9)
     rake (13.3.1)
     rest-client (2.1.0)
       http-accept (>= 1.7.0, < 2.0)
